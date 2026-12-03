@@ -1,5 +1,5 @@
 {
-  "calc_date": "2026年12月02日",
+  "calc_date": "2026年12月03日",
   "season_start": "10/01～12/31",
   "season_number": 3,
   "top_n_results": 10,
@@ -11,7 +11,7 @@
       "total_points": 426.8,
       "count_1st": 6,
       "best_score": 57.6,
-      "appearances": 46,
+      "appearances": 47,
       "results": [
         {
           "_index": 0,
@@ -426,6 +426,15 @@
           "rank": 2,
           "total_entries": 34,
           "points": 30.6
+        },
+        {
+          "_index": 46,
+          "tournament_id": "2543179",
+          "tournament_name": "--\tメガスタ5万 平日18.30-21時",
+          "date": "12/03",
+          "rank": 12,
+          "total_entries": 32,
+          "points": 0.0
         }
       ],
       "top_result_indices": [
@@ -1170,7 +1179,7 @@
       "total_points": 325.3,
       "count_1st": 4,
       "best_score": 69.0,
-      "appearances": 36,
+      "appearances": 37,
       "results": [
         {
           "_index": 0,
@@ -1495,6 +1504,15 @@
           "rank": 4,
           "total_entries": 38,
           "points": 26.6
+        },
+        {
+          "_index": 36,
+          "tournament_id": "2543179",
+          "tournament_name": "--\tメガスタ5万 平日18.30-21時",
+          "date": "12/03",
+          "rank": 10,
+          "total_entries": 32,
+          "points": 0.0
         }
       ],
       "top_result_indices": [
@@ -1952,7 +1970,7 @@
       "total_points": 317.5,
       "count_1st": 3,
       "best_score": 65.0,
-      "appearances": 46,
+      "appearances": 47,
       "results": [
         {
           "_index": 0,
@@ -2367,6 +2385,15 @@
           "rank": 13,
           "total_entries": 34,
           "points": 0.0
+        },
+        {
+          "_index": 46,
+          "tournament_id": "2543179",
+          "tournament_name": "--\tメガスタ5万 平日18.30-21時",
+          "date": "12/03",
+          "rank": 8,
+          "total_entries": 32,
+          "points": 0.0
         }
       ],
       "top_result_indices": [
@@ -2385,10 +2412,10 @@
     {
       "id": "628716",
       "nickname": "かぐ",
-      "total_points": 302.7,
+      "total_points": 313.3,
       "count_1st": 2,
       "best_score": 48.6,
-      "appearances": 31,
+      "appearances": 32,
       "results": [
         {
           "_index": 0,
@@ -2668,19 +2695,158 @@
           "rank": 1,
           "total_entries": 34,
           "points": 34.0
+        },
+        {
+          "_index": 31,
+          "tournament_id": "2543179",
+          "tournament_name": "--\tメガスタ5万 平日18.30-21時",
+          "date": "12/03",
+          "rank": 3,
+          "total_entries": 32,
+          "points": 25.6
         }
       ],
       "top_result_indices": [
         6,
         7,
-        11,
         13,
         17,
         20,
         21,
         24,
         26,
-        30
+        30,
+        31
+      ]
+    },
+    {
+      "id": "242338",
+      "nickname": "ハリー•ポーカー",
+      "total_points": 309.5,
+      "count_1st": 0,
+      "best_score": 50.4,
+      "appearances": 12,
+      "results": [
+        {
+          "_index": 0,
+          "tournament_id": "2446848",
+          "tournament_name": "18:30~21:30\t【100％】🔥３Kギガスタック🔥【10万点】",
+          "date": "10/07",
+          "rank": 2,
+          "total_entries": 34,
+          "points": 30.6
+        },
+        {
+          "_index": 1,
+          "tournament_id": "2446876",
+          "tournament_name": "17:30~20:30\t【３位まで保証】🏰ディズニーペアチケットトーナメント🏰【３Ｋ】",
+          "date": "10/12",
+          "rank": 6,
+          "total_entries": 69,
+          "points": 34.5
+        },
+        {
+          "_index": 2,
+          "tournament_id": "2446849",
+          "tournament_name": "18:30~21:30\t【100％】🔥３Kギガスタック🔥【10万点】",
+          "date": "10/15",
+          "rank": 2,
+          "total_entries": 38,
+          "points": 34.2
+        },
+        {
+          "_index": 3,
+          "tournament_id": "2480661",
+          "tournament_name": "18:30~21:30\t【100％】🔥３Kギガスタック🔥【10万点】",
+          "date": "10/21",
+          "rank": 12,
+          "total_entries": 48,
+          "points": 0.0
+        },
+        {
+          "_index": 4,
+          "tournament_id": "2446859",
+          "tournament_name": "18:30~21:30\t🔥【100% Deep Stackトーナメント】🔥【2K】",
+          "date": "10/28",
+          "rank": 4,
+          "total_entries": 29,
+          "points": 20.3
+        },
+        {
+          "_index": 5,
+          "tournament_id": "2446841",
+          "tournament_name": "18:30~21:30\t🍖🍣🌾 選べる豪華グルメカップ 🌾🍣🍖",
+          "date": "10/30",
+          "rank": 4,
+          "total_entries": 45,
+          "points": 31.5
+        },
+        {
+          "_index": 6,
+          "tournament_id": "2495433",
+          "tournament_name": "18:30~21:30\t🔥２Kゲリラトナメ🔥",
+          "date": "11/04",
+          "rank": 2,
+          "total_entries": 34,
+          "points": 30.6
+        },
+        {
+          "_index": 7,
+          "tournament_id": "2495424",
+          "tournament_name": "18:30~21:30\t🔥２Kゲリラトナメ🔥",
+          "date": "11/09",
+          "rank": 13,
+          "total_entries": 51,
+          "points": 0.0
+        },
+        {
+          "_index": 8,
+          "tournament_id": "2493631",
+          "tournament_name": "--\tメガスタ5万 平日18.30-21時",
+          "date": "11/11",
+          "rank": 3,
+          "total_entries": 35,
+          "points": 28.0
+        },
+        {
+          "_index": 9,
+          "tournament_id": "2492438",
+          "tournament_name": "17:30~20:30\t【３位まで保証】🏰ディズニーペアチケットトーナメント🏰【３Ｋ】",
+          "date": "11/14",
+          "rank": 6,
+          "total_entries": 54,
+          "points": 27.0
+        },
+        {
+          "_index": 10,
+          "tournament_id": "2543167",
+          "tournament_name": "18:30~21:30\t🔥２Kゲリラトナメ🔥",
+          "date": "12/01",
+          "rank": 4,
+          "total_entries": 72,
+          "points": 50.4
+        },
+        {
+          "_index": 11,
+          "tournament_id": "2543179",
+          "tournament_name": "--\tメガスタ5万 平日18.30-21時",
+          "date": "12/03",
+          "rank": 4,
+          "total_entries": 32,
+          "points": 22.4
+        }
+      ],
+      "top_result_indices": [
+        0,
+        1,
+        2,
+        4,
+        5,
+        6,
+        8,
+        9,
+        10,
+        11
       ]
     },
     {
@@ -3012,133 +3178,12 @@
       ]
     },
     {
-      "id": "242338",
-      "nickname": "ハリー•ポーカー",
-      "total_points": 287.1,
-      "count_1st": 0,
-      "best_score": 50.4,
-      "appearances": 11,
-      "results": [
-        {
-          "_index": 0,
-          "tournament_id": "2446848",
-          "tournament_name": "18:30~21:30\t【100％】🔥３Kギガスタック🔥【10万点】",
-          "date": "10/07",
-          "rank": 2,
-          "total_entries": 34,
-          "points": 30.6
-        },
-        {
-          "_index": 1,
-          "tournament_id": "2446876",
-          "tournament_name": "17:30~20:30\t【３位まで保証】🏰ディズニーペアチケットトーナメント🏰【３Ｋ】",
-          "date": "10/12",
-          "rank": 6,
-          "total_entries": 69,
-          "points": 34.5
-        },
-        {
-          "_index": 2,
-          "tournament_id": "2446849",
-          "tournament_name": "18:30~21:30\t【100％】🔥３Kギガスタック🔥【10万点】",
-          "date": "10/15",
-          "rank": 2,
-          "total_entries": 38,
-          "points": 34.2
-        },
-        {
-          "_index": 3,
-          "tournament_id": "2480661",
-          "tournament_name": "18:30~21:30\t【100％】🔥３Kギガスタック🔥【10万点】",
-          "date": "10/21",
-          "rank": 12,
-          "total_entries": 48,
-          "points": 0.0
-        },
-        {
-          "_index": 4,
-          "tournament_id": "2446859",
-          "tournament_name": "18:30~21:30\t🔥【100% Deep Stackトーナメント】🔥【2K】",
-          "date": "10/28",
-          "rank": 4,
-          "total_entries": 29,
-          "points": 20.3
-        },
-        {
-          "_index": 5,
-          "tournament_id": "2446841",
-          "tournament_name": "18:30~21:30\t🍖🍣🌾 選べる豪華グルメカップ 🌾🍣🍖",
-          "date": "10/30",
-          "rank": 4,
-          "total_entries": 45,
-          "points": 31.5
-        },
-        {
-          "_index": 6,
-          "tournament_id": "2495433",
-          "tournament_name": "18:30~21:30\t🔥２Kゲリラトナメ🔥",
-          "date": "11/04",
-          "rank": 2,
-          "total_entries": 34,
-          "points": 30.6
-        },
-        {
-          "_index": 7,
-          "tournament_id": "2495424",
-          "tournament_name": "18:30~21:30\t🔥２Kゲリラトナメ🔥",
-          "date": "11/09",
-          "rank": 13,
-          "total_entries": 51,
-          "points": 0.0
-        },
-        {
-          "_index": 8,
-          "tournament_id": "2493631",
-          "tournament_name": "--\tメガスタ5万 平日18.30-21時",
-          "date": "11/11",
-          "rank": 3,
-          "total_entries": 35,
-          "points": 28.0
-        },
-        {
-          "_index": 9,
-          "tournament_id": "2492438",
-          "tournament_name": "17:30~20:30\t【３位まで保証】🏰ディズニーペアチケットトーナメント🏰【３Ｋ】",
-          "date": "11/14",
-          "rank": 6,
-          "total_entries": 54,
-          "points": 27.0
-        },
-        {
-          "_index": 10,
-          "tournament_id": "2543167",
-          "tournament_name": "18:30~21:30\t🔥２Kゲリラトナメ🔥",
-          "date": "12/01",
-          "rank": 4,
-          "total_entries": 72,
-          "points": 50.4
-        }
-      ],
-      "top_result_indices": [
-        0,
-        1,
-        2,
-        3,
-        4,
-        5,
-        6,
-        8,
-        9,
-        10
-      ]
-    },
-    {
       "id": "682638",
       "nickname": "Ｈユーた",
-      "total_points": 284.6,
+      "total_points": 285.8,
       "count_1st": 2,
       "best_score": 57.0,
-      "appearances": 30,
+      "appearances": 31,
       "results": [
         {
           "_index": 0,
@@ -3409,6 +3454,15 @@
           "rank": 18,
           "total_entries": 72,
           "points": 0.0
+        },
+        {
+          "_index": 30,
+          "tournament_id": "2543179",
+          "tournament_name": "--\tメガスタ5万 平日18.30-21時",
+          "date": "12/03",
+          "rank": 5,
+          "total_entries": 32,
+          "points": 19.2
         }
       ],
       "top_result_indices": [
@@ -3418,10 +3472,10 @@
         11,
         12,
         19,
-        20,
         21,
         24,
-        25
+        25,
+        30
       ]
     },
     {
@@ -4737,7 +4791,7 @@
       "total_points": 209.1,
       "count_1st": 2,
       "best_score": 45.0,
-      "appearances": 33,
+      "appearances": 34,
       "results": [
         {
           "_index": 0,
@@ -5034,6 +5088,15 @@
           "date": "12/01",
           "rank": 11,
           "total_entries": 72,
+          "points": 0.0
+        },
+        {
+          "_index": 33,
+          "tournament_id": "2543179",
+          "tournament_name": "--\tメガスタ5万 平日18.30-21時",
+          "date": "12/03",
+          "rank": 7,
+          "total_entries": 32,
           "points": 0.0
         }
       ],
@@ -5568,7 +5631,7 @@
       "total_points": 198.1,
       "count_1st": 2,
       "best_score": 44.8,
-      "appearances": 15,
+      "appearances": 16,
       "results": [
         {
           "_index": 0,
@@ -5704,6 +5767,15 @@
           "rank": 6,
           "total_entries": 41,
           "points": 20.5
+        },
+        {
+          "_index": 15,
+          "tournament_id": "2543179",
+          "tournament_name": "--\tメガスタ5万 平日18.30-21時",
+          "date": "12/03",
+          "rank": 11,
+          "total_entries": 32,
+          "points": 0.0
         }
       ],
       "top_result_indices": [
@@ -7189,7 +7261,7 @@
       "total_points": 141.7,
       "count_1st": 0,
       "best_score": 31.2,
-      "appearances": 16,
+      "appearances": 17,
       "results": [
         {
           "_index": 0,
@@ -7333,6 +7405,15 @@
           "date": "12/02",
           "rank": 10,
           "total_entries": 34,
+          "points": 0.0
+        },
+        {
+          "_index": 16,
+          "tournament_id": "2543179",
+          "tournament_name": "--\tメガスタ5万 平日18.30-21時",
+          "date": "12/03",
+          "rank": 9,
+          "total_entries": 32,
           "points": 0.0
         }
       ],
@@ -7607,6 +7688,88 @@
       ]
     },
     {
+      "id": "643084",
+      "nickname": "らん",
+      "total_points": 124.2,
+      "count_1st": 2,
+      "best_score": 37.8,
+      "appearances": 7,
+      "results": [
+        {
+          "_index": 0,
+          "tournament_id": "2493624",
+          "tournament_name": "18:30~21:30\t【100％】🔥３Kギガスタック🔥【10万点】",
+          "date": "11/02",
+          "rank": 2,
+          "total_entries": 42,
+          "points": 37.8
+        },
+        {
+          "_index": 1,
+          "tournament_id": "2490281",
+          "tournament_name": "18:30~22:30\t【100％】🏆 4K ドリームカップ 🏆",
+          "date": "11/06",
+          "rank": 8,
+          "total_entries": 30,
+          "points": 0.0
+        },
+        {
+          "_index": 2,
+          "tournament_id": "2495424",
+          "tournament_name": "18:30~21:30\t🔥２Kゲリラトナメ🔥",
+          "date": "11/09",
+          "rank": 10,
+          "total_entries": 51,
+          "points": 0.0
+        },
+        {
+          "_index": 3,
+          "tournament_id": "2493627",
+          "tournament_name": "18:30~21:30\t【100％】🏆 4K ドリームカップ 🏆",
+          "date": "11/12",
+          "rank": 1,
+          "total_entries": 24,
+          "points": 24.0
+        },
+        {
+          "_index": 4,
+          "tournament_id": "2522941",
+          "tournament_name": "18:30~21:30\t【100％】🔥３Kギガスタック🔥【10万点】",
+          "date": "11/24",
+          "rank": 9,
+          "total_entries": 23,
+          "points": 0.0
+        },
+        {
+          "_index": 5,
+          "tournament_id": "2534229",
+          "tournament_name": "18:30~22:30\t🏆【3位まで10倍チャンス】🏆",
+          "date": "11/30",
+          "rank": 3,
+          "total_entries": 38,
+          "points": 30.4
+        },
+        {
+          "_index": 6,
+          "tournament_id": "2543179",
+          "tournament_name": "--\tメガスタ5万 平日18.30-21時",
+          "date": "12/03",
+          "rank": 1,
+          "total_entries": 32,
+          "points": 32.0
+        }
+      ],
+      "top_result_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
       "id": "612363",
       "nickname": "じんや",
       "total_points": 101.8,
@@ -7817,78 +7980,6 @@
         7,
         8,
         9
-      ]
-    },
-    {
-      "id": "643084",
-      "nickname": "らん",
-      "total_points": 92.2,
-      "count_1st": 1,
-      "best_score": 37.8,
-      "appearances": 6,
-      "results": [
-        {
-          "_index": 0,
-          "tournament_id": "2493624",
-          "tournament_name": "18:30~21:30\t【100％】🔥３Kギガスタック🔥【10万点】",
-          "date": "11/02",
-          "rank": 2,
-          "total_entries": 42,
-          "points": 37.8
-        },
-        {
-          "_index": 1,
-          "tournament_id": "2490281",
-          "tournament_name": "18:30~22:30\t【100％】🏆 4K ドリームカップ 🏆",
-          "date": "11/06",
-          "rank": 8,
-          "total_entries": 30,
-          "points": 0.0
-        },
-        {
-          "_index": 2,
-          "tournament_id": "2495424",
-          "tournament_name": "18:30~21:30\t🔥２Kゲリラトナメ🔥",
-          "date": "11/09",
-          "rank": 10,
-          "total_entries": 51,
-          "points": 0.0
-        },
-        {
-          "_index": 3,
-          "tournament_id": "2493627",
-          "tournament_name": "18:30~21:30\t【100％】🏆 4K ドリームカップ 🏆",
-          "date": "11/12",
-          "rank": 1,
-          "total_entries": 24,
-          "points": 24.0
-        },
-        {
-          "_index": 4,
-          "tournament_id": "2522941",
-          "tournament_name": "18:30~21:30\t【100％】🔥３Kギガスタック🔥【10万点】",
-          "date": "11/24",
-          "rank": 9,
-          "total_entries": 23,
-          "points": 0.0
-        },
-        {
-          "_index": 5,
-          "tournament_id": "2534229",
-          "tournament_name": "18:30~22:30\t🏆【3位まで10倍チャンス】🏆",
-          "date": "11/30",
-          "rank": 3,
-          "total_entries": 38,
-          "points": 30.4
-        }
-      ],
-      "top_result_indices": [
-        0,
-        1,
-        2,
-        3,
-        4,
-        5
       ]
     },
     {
@@ -8330,6 +8421,78 @@
       "top_result_indices": [
         0,
         1
+      ]
+    },
+    {
+      "id": "676391",
+      "nickname": "てんちむ",
+      "total_points": 72.0,
+      "count_1st": 0,
+      "best_score": 43.2,
+      "appearances": 6,
+      "results": [
+        {
+          "_index": 0,
+          "tournament_id": "2446855",
+          "tournament_name": "18:30~21:30\t🔥【100% Deep Stackトーナメント】🔥【2K】",
+          "date": "10/06",
+          "rank": 10,
+          "total_entries": 31,
+          "points": 0.0
+        },
+        {
+          "_index": 1,
+          "tournament_id": "2480661",
+          "tournament_name": "18:30~21:30\t【100％】🔥３Kギガスタック🔥【10万点】",
+          "date": "10/21",
+          "rank": 8,
+          "total_entries": 48,
+          "points": 0.0
+        },
+        {
+          "_index": 2,
+          "tournament_id": "2446881",
+          "tournament_name": "17:30~20:30\t【２位まで保証】Switch 2 トーナメント",
+          "date": "10/24",
+          "rank": 2,
+          "total_entries": 48,
+          "points": 43.2
+        },
+        {
+          "_index": 3,
+          "tournament_id": "2534226",
+          "tournament_name": "17:30~20:30\t【３位まで保証】🏰ディズニーペアチケットトーナメント🏰【３Ｋ】",
+          "date": "11/28",
+          "rank": 9,
+          "total_entries": 44,
+          "points": 0.0
+        },
+        {
+          "_index": 4,
+          "tournament_id": "2534227",
+          "tournament_name": "13:00~16:00\t☀️【夜トナメ2,000円OFF券付き】FRUITS DAYTIME TOURNAMENT☀️",
+          "date": "11/28",
+          "rank": 7,
+          "total_entries": 19,
+          "points": 0.0
+        },
+        {
+          "_index": 5,
+          "tournament_id": "2543179",
+          "tournament_name": "--\tメガスタ5万 平日18.30-21時",
+          "date": "12/03",
+          "rank": 2,
+          "total_entries": 32,
+          "points": 28.8
+        }
+      ],
+      "top_result_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
       ]
     },
     {
@@ -9023,6 +9186,48 @@
       ]
     },
     {
+      "id": "532515",
+      "nickname": "きたむら",
+      "total_points": 43.9,
+      "count_1st": 0,
+      "best_score": 27.9,
+      "appearances": 3,
+      "results": [
+        {
+          "_index": 0,
+          "tournament_id": "2446855",
+          "tournament_name": "18:30~21:30\t🔥【100% Deep Stackトーナメント】🔥【2K】",
+          "date": "10/06",
+          "rank": 2,
+          "total_entries": 31,
+          "points": 27.9
+        },
+        {
+          "_index": 1,
+          "tournament_id": "2446881",
+          "tournament_name": "17:30~20:30\t【２位まで保証】Switch 2 トーナメント",
+          "date": "10/24",
+          "rank": 17,
+          "total_entries": 48,
+          "points": 0.0
+        },
+        {
+          "_index": 2,
+          "tournament_id": "2543179",
+          "tournament_name": "--\tメガスタ5万 平日18.30-21時",
+          "date": "12/03",
+          "rank": 6,
+          "total_entries": 32,
+          "points": 16.0
+        }
+      ],
+      "top_result_indices": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
       "id": "309514",
       "nickname": "おれがT",
       "total_points": 43.3,
@@ -9134,68 +9339,6 @@
       ],
       "top_result_indices": [
         0
-      ]
-    },
-    {
-      "id": "676391",
-      "nickname": "てんちむ",
-      "total_points": 43.2,
-      "count_1st": 0,
-      "best_score": 43.2,
-      "appearances": 5,
-      "results": [
-        {
-          "_index": 0,
-          "tournament_id": "2446855",
-          "tournament_name": "18:30~21:30\t🔥【100% Deep Stackトーナメント】🔥【2K】",
-          "date": "10/06",
-          "rank": 10,
-          "total_entries": 31,
-          "points": 0.0
-        },
-        {
-          "_index": 1,
-          "tournament_id": "2480661",
-          "tournament_name": "18:30~21:30\t【100％】🔥３Kギガスタック🔥【10万点】",
-          "date": "10/21",
-          "rank": 8,
-          "total_entries": 48,
-          "points": 0.0
-        },
-        {
-          "_index": 2,
-          "tournament_id": "2446881",
-          "tournament_name": "17:30~20:30\t【２位まで保証】Switch 2 トーナメント",
-          "date": "10/24",
-          "rank": 2,
-          "total_entries": 48,
-          "points": 43.2
-        },
-        {
-          "_index": 3,
-          "tournament_id": "2534226",
-          "tournament_name": "17:30~20:30\t【３位まで保証】🏰ディズニーペアチケットトーナメント🏰【３Ｋ】",
-          "date": "11/28",
-          "rank": 9,
-          "total_entries": 44,
-          "points": 0.0
-        },
-        {
-          "_index": 4,
-          "tournament_id": "2534227",
-          "tournament_name": "13:00~16:00\t☀️【夜トナメ2,000円OFF券付き】FRUITS DAYTIME TOURNAMENT☀️",
-          "date": "11/28",
-          "rank": 7,
-          "total_entries": 19,
-          "points": 0.0
-        }
-      ],
-      "top_result_indices": [
-        0,
-        1,
-        2,
-        3,
-        4
       ]
     },
     {
@@ -9949,38 +10092,6 @@
           "rank": 4,
           "total_entries": 41,
           "points": 28.7
-        }
-      ],
-      "top_result_indices": [
-        0,
-        1
-      ]
-    },
-    {
-      "id": "532515",
-      "nickname": "きたむら",
-      "total_points": 27.9,
-      "count_1st": 0,
-      "best_score": 27.9,
-      "appearances": 2,
-      "results": [
-        {
-          "_index": 0,
-          "tournament_id": "2446855",
-          "tournament_name": "18:30~21:30\t🔥【100% Deep Stackトーナメント】🔥【2K】",
-          "date": "10/06",
-          "rank": 2,
-          "total_entries": 31,
-          "points": 27.9
-        },
-        {
-          "_index": 1,
-          "tournament_id": "2446881",
-          "tournament_name": "17:30~20:30\t【２位まで保証】Switch 2 トーナメント",
-          "date": "10/24",
-          "rank": 17,
-          "total_entries": 48,
-          "points": 0.0
         }
       ],
       "top_result_indices": [
