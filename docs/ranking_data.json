@@ -6,6 +6,80 @@
   "eligible_rank": 15,
   "players": [
     {
+      "id": "157854",
+      "nickname": "シブコ",
+      "total_points": 92.8,
+      "count_1st": 0,
+      "best_score": 53.6,
+      "appearances": 3,
+      "results": [
+        {
+          "_index": 0,
+          "tournament_id": "2577149",
+          "tournament_name": "17:30~22:30\t🎍2027 Happy New Year🎍運だめしトーナメント 🏆",
+          "date": "01/01",
+          "rank": 3,
+          "total_entries": 67,
+          "points": 53.6
+        },
+        {
+          "_index": 1,
+          "tournament_id": "2577092",
+          "tournament_name": "13:00~16:00\t【年末年始】特別フリーロール",
+          "date": "01/02",
+          "rank": 16,
+          "total_entries": 44,
+          "points": 0.0
+        },
+        {
+          "_index": 2,
+          "tournament_id": "2577151",
+          "tournament_name": "17:30~20:30\t🎍2027 Happy New Year🎍運だめしトーナメント 🏆",
+          "date": "01/02",
+          "rank": 3,
+          "total_entries": 49,
+          "points": 39.2
+        }
+      ],
+      "top_result_indices": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "id": "299504",
+      "nickname": "˚. ✦. ˳·˖✶ ⋆. ✧̣̇˚. ぶらん˚. ✦. ˳·˖✶ ⋆. ✧̣̇˚.",
+      "total_points": 73.9,
+      "count_1st": 0,
+      "best_score": 39.6,
+      "appearances": 2,
+      "results": [
+        {
+          "_index": 0,
+          "tournament_id": "2577092",
+          "tournament_name": "13:00~16:00\t【年末年始】特別フリーロール",
+          "date": "01/02",
+          "rank": 2,
+          "total_entries": 44,
+          "points": 39.6
+        },
+        {
+          "_index": 1,
+          "tournament_id": "2577151",
+          "tournament_name": "17:30~20:30\t🎍2027 Happy New Year🎍運だめしトーナメント 🏆",
+          "date": "01/02",
+          "rank": 4,
+          "total_entries": 49,
+          "points": 34.3
+        }
+      ],
+      "top_result_indices": [
+        0,
+        1
+      ]
+    },
+    {
       "id": "131293",
       "nickname": "てつ",
       "total_points": 67.0,
@@ -50,25 +124,35 @@
       ]
     },
     {
-      "id": "157854",
-      "nickname": "シブコ",
-      "total_points": 53.6,
-      "count_1st": 0,
-      "best_score": 53.6,
-      "appearances": 1,
+      "id": "324879",
+      "nickname": "SANKICHI",
+      "total_points": 49.0,
+      "count_1st": 1,
+      "best_score": 49.0,
+      "appearances": 2,
       "results": [
         {
           "_index": 0,
           "tournament_id": "2577149",
           "tournament_name": "17:30~22:30\t🎍2027 Happy New Year🎍運だめしトーナメント 🏆",
           "date": "01/01",
-          "rank": 3,
+          "rank": 19,
           "total_entries": 67,
-          "points": 53.6
+          "points": 0.0
+        },
+        {
+          "_index": 1,
+          "tournament_id": "2577151",
+          "tournament_name": "17:30~20:30\t🎍2027 Happy New Year🎍運だめしトーナメント 🏆",
+          "date": "01/02",
+          "rank": 1,
+          "total_entries": 49,
+          "points": 49.0
         }
       ],
       "top_result_indices": [
-        0
+        0,
+        1
       ]
     },
     {
@@ -77,7 +161,7 @@
       "total_points": 46.9,
       "count_1st": 0,
       "best_score": 46.9,
-      "appearances": 1,
+      "appearances": 2,
       "results": [
         {
           "_index": 0,
@@ -87,6 +171,70 @@
           "rank": 4,
           "total_entries": 67,
           "points": 46.9
+        },
+        {
+          "_index": 1,
+          "tournament_id": "2577151",
+          "tournament_name": "17:30~20:30\t🎍2027 Happy New Year🎍運だめしトーナメント 🏆",
+          "date": "01/02",
+          "rank": 16,
+          "total_entries": 49,
+          "points": 0.0
+        }
+      ],
+      "top_result_indices": [
+        0,
+        1
+      ]
+    },
+    {
+      "id": "402672",
+      "nickname": "M",
+      "total_points": 44.1,
+      "count_1st": 0,
+      "best_score": 44.1,
+      "appearances": 2,
+      "results": [
+        {
+          "_index": 0,
+          "tournament_id": "2577149",
+          "tournament_name": "17:30~22:30\t🎍2027 Happy New Year🎍運だめしトーナメント 🏆",
+          "date": "01/01",
+          "rank": 20,
+          "total_entries": 67,
+          "points": 0.0
+        },
+        {
+          "_index": 1,
+          "tournament_id": "2577151",
+          "tournament_name": "17:30~20:30\t🎍2027 Happy New Year🎍運だめしトーナメント 🏆",
+          "date": "01/02",
+          "rank": 2,
+          "total_entries": 49,
+          "points": 44.1
+        }
+      ],
+      "top_result_indices": [
+        0,
+        1
+      ]
+    },
+    {
+      "id": "335684",
+      "nickname": "おおこし",
+      "total_points": 44.0,
+      "count_1st": 1,
+      "best_score": 44.0,
+      "appearances": 1,
+      "results": [
+        {
+          "_index": 0,
+          "tournament_id": "2577092",
+          "tournament_name": "13:00~16:00\t【年末年始】特別フリーロール",
+          "date": "01/02",
+          "rank": 1,
+          "total_entries": 44,
+          "points": 44.0
         }
       ],
       "top_result_indices": [
@@ -99,7 +247,7 @@
       "total_points": 40.2,
       "count_1st": 0,
       "best_score": 40.2,
-      "appearances": 1,
+      "appearances": 3,
       "results": [
         {
           "_index": 0,
@@ -109,6 +257,48 @@
           "rank": 5,
           "total_entries": 67,
           "points": 40.2
+        },
+        {
+          "_index": 1,
+          "tournament_id": "2577092",
+          "tournament_name": "13:00~16:00\t【年末年始】特別フリーロール",
+          "date": "01/02",
+          "rank": 10,
+          "total_entries": 44,
+          "points": 0.0
+        },
+        {
+          "_index": 2,
+          "tournament_id": "2577151",
+          "tournament_name": "17:30~20:30\t🎍2027 Happy New Year🎍運だめしトーナメント 🏆",
+          "date": "01/02",
+          "rank": 7,
+          "total_entries": 49,
+          "points": 0.0
+        }
+      ],
+      "top_result_indices": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "id": "678693",
+      "nickname": "ﾊｰ",
+      "total_points": 35.2,
+      "count_1st": 0,
+      "best_score": 35.2,
+      "appearances": 1,
+      "results": [
+        {
+          "_index": 0,
+          "tournament_id": "2577092",
+          "tournament_name": "13:00~16:00\t【年末年始】特別フリーロール",
+          "date": "01/02",
+          "rank": 3,
+          "total_entries": 44,
+          "points": 35.2
         }
       ],
       "top_result_indices": [
@@ -138,12 +328,176 @@
       ]
     },
     {
+      "id": "123489",
+      "nickname": "レン",
+      "total_points": 30.8,
+      "count_1st": 0,
+      "best_score": 30.8,
+      "appearances": 1,
+      "results": [
+        {
+          "_index": 0,
+          "tournament_id": "2577092",
+          "tournament_name": "13:00~16:00\t【年末年始】特別フリーロール",
+          "date": "01/02",
+          "rank": 4,
+          "total_entries": 44,
+          "points": 30.8
+        }
+      ],
+      "top_result_indices": [
+        0
+      ]
+    },
+    {
+      "id": "543188",
+      "nickname": "シン",
+      "total_points": 29.4,
+      "count_1st": 0,
+      "best_score": 29.4,
+      "appearances": 1,
+      "results": [
+        {
+          "_index": 0,
+          "tournament_id": "2577151",
+          "tournament_name": "17:30~20:30\t🎍2027 Happy New Year🎍運だめしトーナメント 🏆",
+          "date": "01/02",
+          "rank": 5,
+          "total_entries": 49,
+          "points": 29.4
+        }
+      ],
+      "top_result_indices": [
+        0
+      ]
+    },
+    {
+      "id": "549267",
+      "nickname": "み。",
+      "total_points": 26.4,
+      "count_1st": 0,
+      "best_score": 26.4,
+      "appearances": 2,
+      "results": [
+        {
+          "_index": 0,
+          "tournament_id": "2577149",
+          "tournament_name": "17:30~22:30\t🎍2027 Happy New Year🎍運だめしトーナメント 🏆",
+          "date": "01/01",
+          "rank": 28,
+          "total_entries": 67,
+          "points": 0.0
+        },
+        {
+          "_index": 1,
+          "tournament_id": "2577092",
+          "tournament_name": "13:00~16:00\t【年末年始】特別フリーロール",
+          "date": "01/02",
+          "rank": 5,
+          "total_entries": 44,
+          "points": 26.4
+        }
+      ],
+      "top_result_indices": [
+        0,
+        1
+      ]
+    },
+    {
+      "id": "237409",
+      "nickname": "やす",
+      "total_points": 24.5,
+      "count_1st": 0,
+      "best_score": 24.5,
+      "appearances": 1,
+      "results": [
+        {
+          "_index": 0,
+          "tournament_id": "2577151",
+          "tournament_name": "17:30~20:30\t🎍2027 Happy New Year🎍運だめしトーナメント 🏆",
+          "date": "01/02",
+          "rank": 6,
+          "total_entries": 49,
+          "points": 24.5
+        }
+      ],
+      "top_result_indices": [
+        0
+      ]
+    },
+    {
+      "id": "492136",
+      "nickname": "しらとり",
+      "total_points": 22.0,
+      "count_1st": 0,
+      "best_score": 22.0,
+      "appearances": 1,
+      "results": [
+        {
+          "_index": 0,
+          "tournament_id": "2577092",
+          "tournament_name": "13:00~16:00\t【年末年始】特別フリーロール",
+          "date": "01/02",
+          "rank": 6,
+          "total_entries": 44,
+          "points": 22.0
+        }
+      ],
+      "top_result_indices": [
+        0
+      ]
+    },
+    {
+      "id": "639910",
+      "nickname": "カネキ",
+      "total_points": 0.0,
+      "count_1st": 0,
+      "best_score": 0.0,
+      "appearances": 1,
+      "results": [
+        {
+          "_index": 0,
+          "tournament_id": "2577092",
+          "tournament_name": "13:00~16:00\t【年末年始】特別フリーロール",
+          "date": "01/02",
+          "rank": 7,
+          "total_entries": 44,
+          "points": 0.0
+        }
+      ],
+      "top_result_indices": [
+        0
+      ]
+    },
+    {
+      "id": "477076",
+      "nickname": "はに。",
+      "total_points": 0.0,
+      "count_1st": 0,
+      "best_score": 0.0,
+      "appearances": 1,
+      "results": [
+        {
+          "_index": 0,
+          "tournament_id": "2577092",
+          "tournament_name": "13:00~16:00\t【年末年始】特別フリーロール",
+          "date": "01/02",
+          "rank": 8,
+          "total_entries": 44,
+          "points": 0.0
+        }
+      ],
+      "top_result_indices": [
+        0
+      ]
+    },
+    {
       "id": "557484",
       "nickname": "くろさきさん",
       "total_points": 0.0,
       "count_1st": 0,
       "best_score": 0.0,
-      "appearances": 1,
+      "appearances": 2,
       "results": [
         {
           "_index": 0,
@@ -152,6 +506,300 @@
           "date": "01/01",
           "rank": 7,
           "total_entries": 67,
+          "points": 0.0
+        },
+        {
+          "_index": 1,
+          "tournament_id": "2577092",
+          "tournament_name": "13:00~16:00\t【年末年始】特別フリーロール",
+          "date": "01/02",
+          "rank": 9,
+          "total_entries": 44,
+          "points": 0.0
+        }
+      ],
+      "top_result_indices": [
+        0,
+        1
+      ]
+    },
+    {
+      "id": "236269",
+      "nickname": "わっきー",
+      "total_points": 0.0,
+      "count_1st": 0,
+      "best_score": 0.0,
+      "appearances": 2,
+      "results": [
+        {
+          "_index": 0,
+          "tournament_id": "2577092",
+          "tournament_name": "13:00~16:00\t【年末年始】特別フリーロール",
+          "date": "01/02",
+          "rank": 11,
+          "total_entries": 44,
+          "points": 0.0
+        },
+        {
+          "_index": 1,
+          "tournament_id": "2577151",
+          "tournament_name": "17:30~20:30\t🎍2027 Happy New Year🎍運だめしトーナメント 🏆",
+          "date": "01/02",
+          "rank": 13,
+          "total_entries": 49,
+          "points": 0.0
+        }
+      ],
+      "top_result_indices": [
+        0,
+        1
+      ]
+    },
+    {
+      "id": "560090",
+      "nickname": "海自",
+      "total_points": 0.0,
+      "count_1st": 0,
+      "best_score": 0.0,
+      "appearances": 1,
+      "results": [
+        {
+          "_index": 0,
+          "tournament_id": "2577092",
+          "tournament_name": "13:00~16:00\t【年末年始】特別フリーロール",
+          "date": "01/02",
+          "rank": 12,
+          "total_entries": 44,
+          "points": 0.0
+        }
+      ],
+      "top_result_indices": [
+        0
+      ]
+    },
+    {
+      "id": "311490",
+      "nickname": "コラショ",
+      "total_points": 0.0,
+      "count_1st": 0,
+      "best_score": 0.0,
+      "appearances": 1,
+      "results": [
+        {
+          "_index": 0,
+          "tournament_id": "2577092",
+          "tournament_name": "13:00~16:00\t【年末年始】特別フリーロール",
+          "date": "01/02",
+          "rank": 13,
+          "total_entries": 44,
+          "points": 0.0
+        }
+      ],
+      "top_result_indices": [
+        0
+      ]
+    },
+    {
+      "id": "425143",
+      "nickname": "よこ",
+      "total_points": 0.0,
+      "count_1st": 0,
+      "best_score": 0.0,
+      "appearances": 1,
+      "results": [
+        {
+          "_index": 0,
+          "tournament_id": "2577092",
+          "tournament_name": "13:00~16:00\t【年末年始】特別フリーロール",
+          "date": "01/02",
+          "rank": 14,
+          "total_entries": 44,
+          "points": 0.0
+        }
+      ],
+      "top_result_indices": [
+        0
+      ]
+    },
+    {
+      "id": "568299",
+      "nickname": "井手",
+      "total_points": 0.0,
+      "count_1st": 0,
+      "best_score": 0.0,
+      "appearances": 1,
+      "results": [
+        {
+          "_index": 0,
+          "tournament_id": "2577092",
+          "tournament_name": "13:00~16:00\t【年末年始】特別フリーロール",
+          "date": "01/02",
+          "rank": 15,
+          "total_entries": 44,
+          "points": 0.0
+        }
+      ],
+      "top_result_indices": [
+        0
+      ]
+    },
+    {
+      "id": "374098",
+      "nickname": "くの",
+      "total_points": 0.0,
+      "count_1st": 0,
+      "best_score": 0.0,
+      "appearances": 1,
+      "results": [
+        {
+          "_index": 0,
+          "tournament_id": "2577092",
+          "tournament_name": "13:00~16:00\t【年末年始】特別フリーロール",
+          "date": "01/02",
+          "rank": 17,
+          "total_entries": 44,
+          "points": 0.0
+        }
+      ],
+      "top_result_indices": [
+        0
+      ]
+    },
+    {
+      "id": "549268",
+      "nickname": "こ。",
+      "total_points": 0.0,
+      "count_1st": 0,
+      "best_score": 0.0,
+      "appearances": 2,
+      "results": [
+        {
+          "_index": 0,
+          "tournament_id": "2577149",
+          "tournament_name": "17:30~22:30\t🎍2027 Happy New Year🎍運だめしトーナメント 🏆",
+          "date": "01/01",
+          "rank": 27,
+          "total_entries": 67,
+          "points": 0.0
+        },
+        {
+          "_index": 1,
+          "tournament_id": "2577092",
+          "tournament_name": "13:00~16:00\t【年末年始】特別フリーロール",
+          "date": "01/02",
+          "rank": 18,
+          "total_entries": 44,
+          "points": 0.0
+        }
+      ],
+      "top_result_indices": [
+        0,
+        1
+      ]
+    },
+    {
+      "id": "620723",
+      "nickname": "やっと",
+      "total_points": 0.0,
+      "count_1st": 0,
+      "best_score": 0.0,
+      "appearances": 1,
+      "results": [
+        {
+          "_index": 0,
+          "tournament_id": "2577092",
+          "tournament_name": "13:00~16:00\t【年末年始】特別フリーロール",
+          "date": "01/02",
+          "rank": 19,
+          "total_entries": 44,
+          "points": 0.0
+        }
+      ],
+      "top_result_indices": [
+        0
+      ]
+    },
+    {
+      "id": "560367",
+      "nickname": "kuru",
+      "total_points": 0.0,
+      "count_1st": 0,
+      "best_score": 0.0,
+      "appearances": 1,
+      "results": [
+        {
+          "_index": 0,
+          "tournament_id": "2577092",
+          "tournament_name": "13:00~16:00\t【年末年始】特別フリーロール",
+          "date": "01/02",
+          "rank": 20,
+          "total_entries": 44,
+          "points": 0.0
+        }
+      ],
+      "top_result_indices": [
+        0
+      ]
+    },
+    {
+      "id": "253910",
+      "nickname": "ばいめいにゃん",
+      "total_points": 0.0,
+      "count_1st": 0,
+      "best_score": 0.0,
+      "appearances": 1,
+      "results": [
+        {
+          "_index": 0,
+          "tournament_id": "2577092",
+          "tournament_name": "13:00~16:00\t【年末年始】特別フリーロール",
+          "date": "01/02",
+          "rank": 21,
+          "total_entries": 44,
+          "points": 0.0
+        }
+      ],
+      "top_result_indices": [
+        0
+      ]
+    },
+    {
+      "id": "279475",
+      "nickname": "DAIMA",
+      "total_points": 0.0,
+      "count_1st": 0,
+      "best_score": 0.0,
+      "appearances": 1,
+      "results": [
+        {
+          "_index": 0,
+          "tournament_id": "2577092",
+          "tournament_name": "13:00~16:00\t【年末年始】特別フリーロール",
+          "date": "01/02",
+          "rank": 22,
+          "total_entries": 44,
+          "points": 0.0
+        }
+      ],
+      "top_result_indices": [
+        0
+      ]
+    },
+    {
+      "id": "327840",
+      "nickname": "yo",
+      "total_points": 0.0,
+      "count_1st": 0,
+      "best_score": 0.0,
+      "appearances": 1,
+      "results": [
+        {
+          "_index": 0,
+          "tournament_id": "2577092",
+          "tournament_name": "13:00~16:00\t【年末年始】特別フリーロール",
+          "date": "01/02",
+          "rank": 23,
+          "total_entries": 44,
           "points": 0.0
         }
       ],
@@ -187,7 +835,7 @@
       "total_points": 0.0,
       "count_1st": 0,
       "best_score": 0.0,
-      "appearances": 1,
+      "appearances": 2,
       "results": [
         {
           "_index": 0,
@@ -197,10 +845,20 @@
           "rank": 9,
           "total_entries": 67,
           "points": 0.0
+        },
+        {
+          "_index": 1,
+          "tournament_id": "2577151",
+          "tournament_name": "17:30~20:30\t🎍2027 Happy New Year🎍運だめしトーナメント 🏆",
+          "date": "01/02",
+          "rank": 14,
+          "total_entries": 49,
+          "points": 0.0
         }
       ],
       "top_result_indices": [
-        0
+        0,
+        1
       ]
     },
     {
@@ -209,7 +867,7 @@
       "total_points": 0.0,
       "count_1st": 0,
       "best_score": 0.0,
-      "appearances": 1,
+      "appearances": 2,
       "results": [
         {
           "_index": 0,
@@ -219,10 +877,20 @@
           "rank": 10,
           "total_entries": 67,
           "points": 0.0
+        },
+        {
+          "_index": 1,
+          "tournament_id": "2577151",
+          "tournament_name": "17:30~20:30\t🎍2027 Happy New Year🎍運だめしトーナメント 🏆",
+          "date": "01/02",
+          "rank": 11,
+          "total_entries": 49,
+          "points": 0.0
         }
       ],
       "top_result_indices": [
-        0
+        0,
+        1
       ]
     },
     {
@@ -402,50 +1070,6 @@
       ]
     },
     {
-      "id": "324879",
-      "nickname": "SANKICHI",
-      "total_points": 0.0,
-      "count_1st": 0,
-      "best_score": 0.0,
-      "appearances": 1,
-      "results": [
-        {
-          "_index": 0,
-          "tournament_id": "2577149",
-          "tournament_name": "17:30~22:30\t🎍2027 Happy New Year🎍運だめしトーナメント 🏆",
-          "date": "01/01",
-          "rank": 19,
-          "total_entries": 67,
-          "points": 0.0
-        }
-      ],
-      "top_result_indices": [
-        0
-      ]
-    },
-    {
-      "id": "402672",
-      "nickname": "M",
-      "total_points": 0.0,
-      "count_1st": 0,
-      "best_score": 0.0,
-      "appearances": 1,
-      "results": [
-        {
-          "_index": 0,
-          "tournament_id": "2577149",
-          "tournament_name": "17:30~22:30\t🎍2027 Happy New Year🎍運だめしトーナメント 🏆",
-          "date": "01/01",
-          "rank": 20,
-          "total_entries": 67,
-          "points": 0.0
-        }
-      ],
-      "top_result_indices": [
-        0
-      ]
-    },
-    {
       "id": "460663",
       "nickname": "js",
       "total_points": 0.0,
@@ -578,50 +1202,6 @@
       ]
     },
     {
-      "id": "549268",
-      "nickname": "こ。",
-      "total_points": 0.0,
-      "count_1st": 0,
-      "best_score": 0.0,
-      "appearances": 1,
-      "results": [
-        {
-          "_index": 0,
-          "tournament_id": "2577149",
-          "tournament_name": "17:30~22:30\t🎍2027 Happy New Year🎍運だめしトーナメント 🏆",
-          "date": "01/01",
-          "rank": 27,
-          "total_entries": 67,
-          "points": 0.0
-        }
-      ],
-      "top_result_indices": [
-        0
-      ]
-    },
-    {
-      "id": "549267",
-      "nickname": "み。",
-      "total_points": 0.0,
-      "count_1st": 0,
-      "best_score": 0.0,
-      "appearances": 1,
-      "results": [
-        {
-          "_index": 0,
-          "tournament_id": "2577149",
-          "tournament_name": "17:30~22:30\t🎍2027 Happy New Year🎍運だめしトーナメント 🏆",
-          "date": "01/01",
-          "rank": 28,
-          "total_entries": 67,
-          "points": 0.0
-        }
-      ],
-      "top_result_indices": [
-        0
-      ]
-    },
-    {
       "id": "542181",
       "nickname": "T.O",
       "total_points": 0.0,
@@ -636,6 +1216,160 @@
           "date": "01/01",
           "rank": 29,
           "total_entries": 67,
+          "points": 0.0
+        }
+      ],
+      "top_result_indices": [
+        0
+      ]
+    },
+    {
+      "id": "263962",
+      "nickname": "よし",
+      "total_points": 0.0,
+      "count_1st": 0,
+      "best_score": 0.0,
+      "appearances": 1,
+      "results": [
+        {
+          "_index": 0,
+          "tournament_id": "2577151",
+          "tournament_name": "17:30~20:30\t🎍2027 Happy New Year🎍運だめしトーナメント 🏆",
+          "date": "01/02",
+          "rank": 8,
+          "total_entries": 49,
+          "points": 0.0
+        }
+      ],
+      "top_result_indices": [
+        0
+      ]
+    },
+    {
+      "id": "575742",
+      "nickname": "MATSU",
+      "total_points": 0.0,
+      "count_1st": 0,
+      "best_score": 0.0,
+      "appearances": 1,
+      "results": [
+        {
+          "_index": 0,
+          "tournament_id": "2577151",
+          "tournament_name": "17:30~20:30\t🎍2027 Happy New Year🎍運だめしトーナメント 🏆",
+          "date": "01/02",
+          "rank": 9,
+          "total_entries": 49,
+          "points": 0.0
+        }
+      ],
+      "top_result_indices": [
+        0
+      ]
+    },
+    {
+      "id": "573959",
+      "nickname": "やまかつ",
+      "total_points": 0.0,
+      "count_1st": 0,
+      "best_score": 0.0,
+      "appearances": 1,
+      "results": [
+        {
+          "_index": 0,
+          "tournament_id": "2577151",
+          "tournament_name": "17:30~20:30\t🎍2027 Happy New Year🎍運だめしトーナメント 🏆",
+          "date": "01/02",
+          "rank": 10,
+          "total_entries": 49,
+          "points": 0.0
+        }
+      ],
+      "top_result_indices": [
+        0
+      ]
+    },
+    {
+      "id": "458361",
+      "nickname": "けけ",
+      "total_points": 0.0,
+      "count_1st": 0,
+      "best_score": 0.0,
+      "appearances": 1,
+      "results": [
+        {
+          "_index": 0,
+          "tournament_id": "2577151",
+          "tournament_name": "17:30~20:30\t🎍2027 Happy New Year🎍運だめしトーナメント 🏆",
+          "date": "01/02",
+          "rank": 12,
+          "total_entries": 49,
+          "points": 0.0
+        }
+      ],
+      "top_result_indices": [
+        0
+      ]
+    },
+    {
+      "id": "612363",
+      "nickname": "じんや",
+      "total_points": 0.0,
+      "count_1st": 0,
+      "best_score": 0.0,
+      "appearances": 1,
+      "results": [
+        {
+          "_index": 0,
+          "tournament_id": "2577151",
+          "tournament_name": "17:30~20:30\t🎍2027 Happy New Year🎍運だめしトーナメント 🏆",
+          "date": "01/02",
+          "rank": 15,
+          "total_entries": 49,
+          "points": 0.0
+        }
+      ],
+      "top_result_indices": [
+        0
+      ]
+    },
+    {
+      "id": "553534",
+      "nickname": "リ",
+      "total_points": 0.0,
+      "count_1st": 0,
+      "best_score": 0.0,
+      "appearances": 1,
+      "results": [
+        {
+          "_index": 0,
+          "tournament_id": "2577151",
+          "tournament_name": "17:30~20:30\t🎍2027 Happy New Year🎍運だめしトーナメント 🏆",
+          "date": "01/02",
+          "rank": 17,
+          "total_entries": 49,
+          "points": 0.0
+        }
+      ],
+      "top_result_indices": [
+        0
+      ]
+    },
+    {
+      "id": "413678",
+      "nickname": "Kei",
+      "total_points": 0.0,
+      "count_1st": 0,
+      "best_score": 0.0,
+      "appearances": 1,
+      "results": [
+        {
+          "_index": 0,
+          "tournament_id": "2577151",
+          "tournament_name": "17:30~20:30\t🎍2027 Happy New Year🎍運だめしトーナメント 🏆",
+          "date": "01/02",
+          "rank": 18,
+          "total_entries": 49,
           "points": 0.0
         }
       ],
